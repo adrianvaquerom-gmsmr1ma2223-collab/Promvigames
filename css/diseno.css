@@ -1,0 +1,238 @@
+body {
+    margin: 0;
+    font-family: Montserrat, sans-serif;
+    background-color: #0a0f2c;
+    color: white;
+    text-align: center;
+}
+
+.logo {
+    width: 200px;
+}
+
+header {
+    background-color: #e0e0e0;
+    padding: 10px 30px;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+}
+
+.menu a {
+    color: #333;
+    margin-right: 15px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+}
+
+.auth {
+    display: flex;
+    align-items: center;
+}
+
+.auth a {
+    margin-left: 10px;
+    color: #333;
+}
+
+.btn-register {
+    background: #00bfff;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.hero {
+    padding: 60px;
+    background-image: url('../img/blue-squares.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h2 {
+    color: #ffffff;
+}
+
+.hero p {
+    color: #00bfff;
+}
+
+.section {
+    padding: 40px;
+}
+
+.logo {
+    width: 450px;
+}
+
+.carrusel {
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+    position: relative;
+}
+
+.slides {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    animation: slide 16s infinite;
+    transition: transform 1s ease-in-out;
+}
+
+.slides img {
+    min-width: 100%; /* 🔥 clave */
+    height: 100%;
+    object-fit: cover;
+}
+
+@keyframes slide {
+    0% { transform: translateX(0); }
+    20% { transform: translateX(0); }
+
+    25% { transform: translateX(-100%); }
+    45% { transform: translateX(-100%); }
+
+    50% { transform: translateX(-200%); }
+    70% { transform: translateX(-200%); }
+
+    75% { transform: translateX(-300%); }
+    95% { transform: translateX(-300%); }
+
+    100% { transform: translateX(0); }
+}
+
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.boton {
+    width: 200px;
+    padding: 15px;
+    background: #111c4e;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.boton img {
+    width: 100%;
+}
+
+.boton:hover {
+    background: #00bfff;
+}
+
+.redes a {
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    background: #00bfff;
+    color: white;
+}
+
+.mensaje {
+    color: lightgreen;
+}
+
+.red-info {
+    color: #ffffff;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.contacto-info {
+    color: #ffffff;
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+.suscripcion-info {
+    color: #ffffff;
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+.footer {
+    background: #0b0f2f;
+    padding: 20px;
+}
+
+.footer-links a {
+    margin: 10px;
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer-links p {
+    margin: 10px;
+    color: #ccc;
+    text-decoration: none;
+}
+
+.cookies {
+    position: fixed;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 800px;
+
+    background: #0a0f2c;
+    border: 2px solid #00bfff;
+    border-radius: 20px;
+    padding: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cookies-botones {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-cookie {
+    padding: 10px;
+    border-radius: 20px;
+    background: #333;
+    color: white;
+    text-decoration: none;
+}
+
+.btn-cookie.aceptar {
+    background: #00bfff;
+}

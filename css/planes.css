@@ -1,0 +1,135 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(180deg, #0a0f2c, #050818);
+    color: white;
+}
+
+header {
+    background: #e0e0e0;
+    padding: 10px 30px;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu a {
+    margin-right: 15px;
+    color: #333;
+    text-decoration: none;
+}
+
+.search-box {
+    display: flex;
+    background: white;
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+}
+
+.auth a {
+    margin-left: 10px;
+    color: #333;
+}
+
+.btn-register {
+    background: #00bfff;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.banner-planes {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #2b6cff, #1b2c7a);
+}
+
+.banner-planes h1 {
+    font-size: 32px;
+}
+
+.banner-planes p {
+    color: #cfd8ff;
+}
+
+/* PLANES */
+.planes {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.planes h2 {
+    margin-bottom: 30px;
+}
+
+.grid-planes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card-plan {
+    background: #142a6b;
+    padding: 25px;
+    border-radius: 15px;
+    width: 260px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+.card-plan:hover {
+    transform: translateY(-5px);
+}
+
+.precio {
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.card-plan ul {
+    text-align: left;
+    padding-left: 20px;
+    font-size: 14px;
+}
+
+.btn-comprar {
+    margin-top: 15px;
+    padding: 10px;
+    width: 100%;
+    background: #2b6cff;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-comprar:hover {
+    background: #1b4ed1;
+}
+
+.nota {
+    margin-top: 30px;
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.footer {
+    background: #0b0f2f;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer-links a {
+    margin: 10px;
+    color: #ccc;
+    text-decoration: none;
+}

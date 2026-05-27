@@ -1,0 +1,135 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0a0f2c;
+    color: white;
+}
+
+header {
+    background: #e0e0e0;
+    padding: 10px 30px;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu a {
+    margin-right: 15px;
+    color: #333;
+    text-decoration: none;
+}
+
+.search-box {
+    display: flex;
+    background: white;
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+}
+
+.auth a {
+    margin-left: 10px;
+    color: #333;
+}
+
+.btn-register {
+    background: #00bfff;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.banner {
+    background-image: url('../img/desarrollo_tecnologico.png');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 50px;
+}
+
+.banner h1 {
+    font-size: 40px;
+    color: #000155;
+}
+
+.banner p {
+    font-size: 20px;
+    color: #003478;
+}
+
+.desplegable {
+    background: #2c44ad;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.opcion {
+    color: #00bfff;
+    margin: 10px 0;
+}
+
+.contenido {
+    padding: 50px;
+}
+
+.texto {
+    font-size: 20px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.titulo {
+    text-align: center;
+    color: #00bfff;
+    margin-top: 40px;
+    margin-bottom: auto;
+    font-size: 32px;
+}
+
+.herramientas {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.tool {
+    width: 200px;
+    text-align: center;
+}
+
+.tool h3 {
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.tool p {
+    color: #ffffff;
+    font-size: 20px;
+}
+
+.tool img {
+    width: 100%;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.footer {
+    background: #0b0f2f;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer-links a {
+    margin: 10px;
+    color: #ccc;
+    text-decoration: none;
+}

@@ -1,0 +1,136 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0a0f2c;
+    color: white;
+}
+
+header {
+    background: #e0e0e0;
+    padding: 10px 30px;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu a {
+    margin-right: 15px;
+    color: #333;
+    text-decoration: none;
+}
+
+.search-box {
+    display: flex;
+    background: white;
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+}
+
+.auth a {
+    margin-left: 10px;
+    color: #333;
+}
+
+.btn-register {
+    background: #00bfff;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.banner {
+    background-image: url('../img/diseno_juegos.png');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 50px;
+}
+
+.banner h1 {
+    font-size: 40px;
+    color: #ffffff;
+}
+
+.banner p {
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.desplegable {
+    background: #2c44ad;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.opcion {
+    color: #00bfff;
+    margin: 10px 0;
+}
+
+.contenido {
+    padding: 30px;
+}
+
+.texto {
+    font-size: 20px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.titulo {
+    text-align: center;
+    color: #00bfff;
+    margin-top: 40px;
+    margin-bottom: auto;
+    font-size: 32px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.card {
+    background: #111c4e;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3 {
+    color: #00bfff;
+    font-size: 24px;
+}
+
+.card p {
+    color: #ffffff;
+    font-size: 20px;
+}
+
+.footer {
+    background: #0b0f2f;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer-links a {
+    margin: 10px;
+    color: #ccc;
+    text-decoration: none;
+}
